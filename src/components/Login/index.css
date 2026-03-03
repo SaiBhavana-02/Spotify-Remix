@@ -1,0 +1,134 @@
+.Login-container {
+  background-image: url('https://res.cloudinary.com/doqujnci2/image/upload/v1770721763/Group_138_1_z0g4rc.png');
+  min-height: 100vh;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: -335px;
+}
+
+.form-background-container {
+  background-color: #181818;
+  width: 280px;
+  height: 337px;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-logo-container {
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-input-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-heading {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+}
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.login-form input {
+  height: 24px;
+  width: 197px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-button {
+  align-self: center;
+  background-color: #1db954;
+  color: #ffffff;
+  border: none;
+  height: 40px;
+  width: 93px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+@media screen and (min-width: 992px) {
+  .Login-container {
+    background-image: url('https://res.cloudinary.com/doqujnci2/image/upload/v1770721088/Group_138_nclc6t.png');
+  }
+  .form-background-container {
+    background-color: #181818;
+    width: 456px;
+    height: 433px;
+    border-radius: 12px;
+  }
+
+  .form-container {
+    width: 408px;
+    height: 383.1441650390625px;
+    gap: 20px;
+  }
+
+  .form-heading {
+    font-size: 32px;
+    font-weight: 700;
+  }
+
+  .login-form label {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  img {
+    width: 144.02528381347656px;
+    height: 59.75348663330078px;
+  }
+
+  .login-form input {
+    height: 45px;
+    width: 360px;
+    margin-bottom: 16px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+  }
+
+  .login-button {
+    background-color: #1db954;
+    color: #ffffff;
+    width: 360px;
+    border: none;
+    height: 48px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+}

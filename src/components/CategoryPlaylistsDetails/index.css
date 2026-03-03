@@ -1,0 +1,129 @@
+.category-container {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar-responsive {
+  display: none;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 20px;
+}
+.category-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+.playlists-list {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+.category-content {
+  padding: 20px;
+}
+.playlist-name {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.playlist-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.playlist-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.playlist-name {
+  margin-left: 20px;
+  font-size: 18px;
+}
+
+.loading-img {
+  width: 124px;
+  height: 52px;
+}
+
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.loading-p {
+  font-size: 32px;
+  font-weight: 700;
+}
+.loader-container,
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.gradient-text {
+  font-size: 148px;
+  font-weight: 800;
+  background: linear-gradient(to top, #00bc43, #1ed760);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0px;
+}
+
+.pageNotFound-p {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.warning-icon {
+  color: #1db954;
+  height: 38px;
+  width: 44px;
+}
+.retry-button {
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border: none;
+  border-radius: 4px;
+}
+
+@media screen and (min-width: 992px) {
+  .sidebar-responsive {
+    display: block;
+  }
+  .playlist-image {
+    width: 166px;
+    height: 166px;
+  }
+  .playlists-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+  }
+  .playlist-link {
+    flex-direction: column;
+  }
+  .playlist-name {
+    font-size: 20px;
+    font-weight: 700;
+  }
+}

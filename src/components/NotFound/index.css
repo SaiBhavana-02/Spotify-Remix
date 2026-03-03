@@ -1,0 +1,36 @@
+.notfound-container {
+  display: flex;
+}
+.notfound-content {
+  width: 100%;
+}
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.gradient-text {
+  font-size: 148px;
+  font-weight: 800;
+  background: linear-gradient(to top, #00bc43, #1ed760);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0px;
+}
+
+.pageNotFound-p {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+@media screen and (min-width: 992px) {
+  .pageNotFound-p {
+    font-size: 40px;
+  }
+
+  .gradient-text {
+    font-size: 400px;
+  }
+}

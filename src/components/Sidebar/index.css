@@ -1,0 +1,56 @@
+.sidebar {
+  width: 100%;
+  height: 56px;
+  display: flex;
+  justify-content: space-between;
+  background-color: #040306;
+  align-items: center;
+}
+
+.logo {
+  width: 64px;
+  height: 24px;
+  margin-left: 20px;
+}
+.logout-container {
+  display: none;
+}
+
+.hamburger-icon {
+  margin-right: 20px;
+}
+
+@media screen and (min-width: 992px) {
+  .sidebar {
+    flex-direction: column;
+    top: 0;
+    left: 0;
+    width: 98px;
+    height: 100vh;
+    background-color: black;
+    padding: 20px;
+    z-index: 1000;
+  }
+
+  .logo {
+    margin-left: 0px;
+  }
+
+  .hamburger-icon {
+    display: none;
+  }
+
+  .logout-container {
+    background-color: transparent;
+    border: none;
+  }
+
+  .logout-container {
+    display: block;
+  }
+
+  .logout-text {
+    font-size: 12px;
+    margin-top: 0px;
+  }
+}

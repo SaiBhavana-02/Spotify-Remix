@@ -1,0 +1,119 @@
+.album-container {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar-responsive {
+  display: none;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 20px;
+  height: 100vh;
+}
+.album-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 4px;
+}
+.album-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.new-releases-heading {
+  display: none;
+}
+.album-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0px;
+}
+.album-artist {
+  font-size: 14px;
+  color: #94a3b8;
+  font-weight: 400;
+}
+.album-table {
+  display: none;
+}
+.album-track-list {
+  display: none;
+  padding: 0;
+  margin: 0px;
+}
+.album-content {
+  margin-left: 30px;
+}
+.track-name-artist {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.track-item {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bottom-player {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 108px;
+  background-color: #181818;
+  border-top: 1px solid #9b9b9b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 1000;
+}
+
+.warning-icon {
+  color: #1db954;
+  height: 38px;
+  width: 44px;
+}
+.retry-button {
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border: none;
+  border-radius: 4px;
+}
+@media screen and (min-width: 992px) {
+  .sidebar-responsive {
+    display: block;
+  }
+  .album-image {
+    width: 295px;
+    height: 295px;
+    border-radius: 8px;
+  }
+  .album-header {
+    align-items: flex-start;
+    flex-direction: row;
+  }
+  .albums-header-content {
+    padding-left: 20px;
+    align-self: flex-end;
+  }
+  .new-releases-heading {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: left;
+  }
+  .album-title {
+    font-size: 80px;
+    margin: 0px;
+  }
+  .album-artist {
+    font-size: 16px;
+    text-align: left;
+  }
+}
