@@ -62,40 +62,40 @@ const CategoryPlaylists = () => {
   }, [id, jwtToken])
 
   const renderLoader = () => (
-    <div data-testid="loader" className="loader-container">
+    <div data-testid='loader' className='loader-container'>
       <img
-        className="loading-img"
-        src="https://res.cloudinary.com/doqujnci2/image/upload/v1770722537/music_ysy7gf.png"
-        alt=""
+        className='loading-img'
+        src='https://res.cloudinary.com/doqujnci2/image/upload/v1770722537/music_ysy7gf.png'
+        alt=''
       />
-      <p className="loading-p">Loading...</p>
+      <p className='loading-p'>Loading...</p>
     </div>
   )
 
   const renderFailure = retryFunction => (
-    <div className="failure-container">
-      <FiAlertTriangle className="warning-icon" />
+    <div className='failure-container'>
+      <FiAlertTriangle className='warning-icon' />
       <p>Something went wrong</p>
-      <button type="button" onClick={retryFunction} className="retry-button">
+      <button type='button' onClick={retryFunction} className='retry-button'>
         Try Again
       </button>
     </div>
   )
 
   const renderSuccess = () => (
-    <div className="category-content">
-      <h1 className="category-title">Podcast</h1>
+    <div className='category-content'>
+      <h1 className='category-title'>Podcast</h1>
 
-      <ul className="playlists-list">
+      <ul className='playlists-list'>
         {playlists.map(item => (
-          <li key={item.id} className="playlist-item">
-            <Link to={`/playlist/${item.id}`} className="playlist-link">
+          <li key={item.id} className='playlist-item'>
+            <Link to={`/playlist/${item.id}`} className='playlist-link'>
               <img
                 src={item.imageUrl}
-                alt="featured playlist"
-                className="playlist-image"
+                alt='featured playlist'
+                className='playlist-image'
               />
-              <p className="playlist-name">{item.name}</p>
+              <p className='playlist-name'>{item.name}</p>
             </Link>
           </li>
         ))}
@@ -117,13 +117,13 @@ const CategoryPlaylists = () => {
   }
 
   return (
-    <div className="category-container">
-      <div className="sidebar-responsive">
+    <div className='category-container'>
+      <div className='sidebar-responsive'>
         <Sidebar />
       </div>
-      <div className="main-container">
-        <button type="button" className="back-btn" onClick={handleBack}>
-          <IoMdArrowBack className="back-icon" />
+      <div className='main-container'>
+        <button type='button' className='back-btn' onClick={handleBack}>
+          <IoMdArrowBack className='back-icon' />
           Back
         </button>
         {renderContent()}
